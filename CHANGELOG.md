@@ -2,3 +2,4 @@
 
 - 2024-01-05: style landing page
 - 2024-01-06: tweak gas limits in config
+- 2024-01-07: add CI workflow
