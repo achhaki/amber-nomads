@@ -4,3 +4,4 @@
 - 2024-01-06: tweak gas limits in config
 - 2024-01-07: add CI workflow
 - 2024-01-07: document deployment steps
+- 2024-01-15: update contract compiler
