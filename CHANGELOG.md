@@ -7,3 +7,4 @@
 - 2024-01-15: update contract compiler
 - 2024-01-15: add batch mint support
 - 2024-01-15: add initial project scaffold
+- 2024-01-16: add tests for the allowlist
