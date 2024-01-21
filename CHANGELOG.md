@@ -11,3 +11,4 @@
 - 2024-01-18: optimize tokenURI loop
 - 2024-01-18: add opensea metadata fields
 - 2024-01-18: add tests for the allowlist
+- 2024-01-21: add security notes
